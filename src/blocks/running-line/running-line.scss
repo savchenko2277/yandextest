@@ -1,0 +1,49 @@
+@use 'lib' as *;
+
+.running-line {
+	$self: &;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    font-family: "MW", sans-serif;
+    text-transform: uppercase;
+    color: var(--main-white);
+    font-size: fluid(22px, 16px);
+    padding: fluid(18px, 10px) 0px;
+    background: var(--main-red);
+    position: relative;
+    z-index: 1;
+
+	&__part {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        text-wrap: nowrap;
+        animation: scroll 15s linear infinite;
+
+        li {
+            padding-right: 12px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+
+            &::after {
+                content: '';
+                display: block;
+                flex: 0 0 auto;
+                width: 6px; height: 6px;
+                background-color: var(--main-white);
+                border-radius: 100%;
+            }
+        }
+	}
+
+    @keyframes scroll {
+        from { transform: translateX(0); }
+        to { transform: translateX(-100%); }
+    }
+
+}

@@ -1,0 +1,54 @@
+@use 'lib' as *;
+
+.team-item {
+    $self: &;
+
+    padding: 0 24px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    &__image {
+        width: fluid(320px, 244px);
+        aspect-ratio: 1 / 1;
+        border-radius: 100%;
+        margin-bottom: 28px;
+        object-fit: cover;
+        flex: 0 0 auto;
+    }
+
+    &__title {
+        margin-bottom: 6px;
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    &__desc {
+        margin-bottom: 20px;
+        font-size: 20px;
+        font-weight: 400;
+        color: var(--text-gray);
+    }
+
+    &__btn {
+        padding: 12px;
+        font-weight: 500;
+        color: var(--main-blue);
+        border: 1px solid var(--main-blue);
+        border-radius: 62px;
+        transition: background-color var(--trans), color var(--trans);
+
+        @include media(">lg") {
+            &:hover {
+                background-color: var(--main-blue);
+                color: var(--main-white);
+            }
+        }
+    }
+
+    &.swiper-slide {
+        display: flex;
+    }
+
+}

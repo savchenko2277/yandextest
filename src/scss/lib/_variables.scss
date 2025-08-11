@@ -14,13 +14,17 @@ $matches: (
 :root {
 	--size: 16px;
 	--background: #fafafa;
-	--text: #272727;
-	--blue: #113859;
-	--blue-rgb: 17, 56, 89;
-	--container: 1400px;
-	--gap: 24px;
-	
-	@media screen and (max-width: 480px) {
-		--gap: 16px;
-	}
+	--container: 1222px;
+
+    --main-red: #F54932;
+    --main-white: #FFFFFF;
+    --main-black: #1F1F1F;
+    --main-blue: #3057A2;
+    --main-yellow: #FBCE51;
+
+    --bg-purple: #E9DED4;
+
+    --text-gray: #313131;
+
+    --trans: 0.3s ease-in-out;
 }

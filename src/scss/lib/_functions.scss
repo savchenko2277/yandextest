@@ -68,7 +68,7 @@
 }
 
 // плавное изменение размера на заданном диапазоне ширины экрана (без медиазапросов, через clamp)
-@function fluid($max, $min, $maxWidth: 1440, $minWidth: 480) {
+@function fluid($max, $min, $maxWidth: 1222, $minWidth: 375) {
 	$maxWidth: use-matches($maxWidth);
 	$minWidth: use-matches($minWidth);
 

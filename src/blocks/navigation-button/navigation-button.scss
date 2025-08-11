@@ -1,0 +1,53 @@
+@use 'lib' as *;
+
+.navigation-button {
+    $self: &;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 100%;
+    background-color: var(--text-gray);
+    flex: 0 0 auto;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color var(--trans);
+
+    &::after {
+        content: '';
+        height: 18px;
+        width: 10px;
+        background-size: contain;
+        background-repeat: no-repeat;
+
+        @include media("<=xs") {
+            width: 7px;
+            height: 14px;
+        }
+    }
+
+    &_prev::after {
+        background-image: url(./images/arrow-left.webp);
+    }
+
+    &_next::after {
+        background-image: url(./images/arrow-right.webp);
+    }
+
+    &.swiper-button-disabled {
+        background-color: rgba($color: #313131, $alpha: 0.2);
+    }
+
+    @include media("<=xs") {
+        width: 36px;
+        height: 36px;
+    }
+
+    @include media(">lg") {
+        &:hover {
+            background-color: var(--main-yellow);
+        }
+    }
+
+}

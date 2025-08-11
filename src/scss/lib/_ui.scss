@@ -1,0 +1,54 @@
+@use "functions.scss" as *;
+
+.title {
+    font-family: "MW", sans-serif;
+    text-transform: uppercase;
+    line-height: 110%;
+
+    b {
+        color: var(--main-red);
+        display: inline;
+    }
+}
+
+.title-60 {
+    font-size: fluid(60px, 36px);
+}
+
+.title-36 {
+    font-size: fluid(36px, 28px);
+}
+
+.title-54 {
+    font-size: fluid(54px, 36px);
+}
+
+.button {
+    background-color: var(--main-black);
+    padding: fluid(20px, 18px) 24px;
+    text-align: center;
+    color: var(--main-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 66px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color var(--trans), color var(--trans);
+
+    &:hover {
+        background-color: var(--main-yellow);
+        color: var(--main-black);
+    }
+}
+
+.button-border {
+    background-color: transparent;
+    border: 2px solid var(--main-black);
+    color: var(--main-black);
+
+    &:hover {
+        background-color: var(--main-black);
+        color: var(--main-white);
+    }
+}

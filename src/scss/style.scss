@@ -14,19 +14,24 @@
 );
 
 @use "../blocks/**/*.scss";
-// @use "../../node_modules/swiper/swiper";
+@use "../../node_modules/swiper/swiper";
 
 // Browsersync mark
-#__bs_notify__ { 
-	background-color: rgba(27, 32, 50, 0.4) !important;
-	color: rgba(250, 250, 250, 0.6) !important;
-}
+// #__bs_notify__ { 
+// 	background-color: rgba(27, 32, 50, 0.4) !important;
+// 	color: rgba(250, 250, 250, 0.6) !important;
+// }
 
 // Include breakpoints badge
-body { @include screen-media(); }
+// body { @include screen-media(); }
 
 
-// @include font-face("Montserrat-ExtraLight", "MR", 200);
+@include font-face("Merriweather_24pt-Regular", "MW", 400);
+@include font-face("Merriweather_24pt-Bold", "MW", 700);
+@include font-face("GolosText-SemiBold", "GT", 600);
+@include font-face("GolosText-Medium", "GT", 500);
+@include font-face("GolosText-Regular", "GT", 400);
+
 // @include font-face("Montserrat-ExtraBold", "MR", 800);
 // @include font-face("Montserrat-SemiBold", "MR", 600);
 // @include font-face("Montserrat-Regular", "MR", 400);
@@ -41,13 +46,14 @@ body, html {
 	// scroll-behavior: smooth;	
 	background-color: var(--background);
 	font-size: var(--size);
-	color: var(--text);
-	font-family: sans-serif;
+	color: var(--text-gray);
+	font-family: "GT", sans-serif;
 	line-height: 1.2;
 	font-weight: 400;
 	display: flex;
 	flex-flow: column nowrap;
 	min-height: 100vh;
+
 }
 
 .footer {
@@ -59,7 +65,6 @@ body, html {
 	display: none;
 }
 
-p { margin-bottom: 10px; }
 em { font-style: italic; }
 strong { font-weight: bold; }
 

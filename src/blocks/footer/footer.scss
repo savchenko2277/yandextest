@@ -1,0 +1,14 @@
+@use 'lib' as *;
+
+.footer {
+	$self: &;
+
+    background: var(--bg-purple);
+    padding-top: 40px;
+    padding-bottom: fluid(72px, 60px);
+
+    &__text {
+        color: var(--text-gray);
+    }
+
+}

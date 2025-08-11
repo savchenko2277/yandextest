@@ -5,20 +5,20 @@
 	margin-left: auto;
 	margin-right: auto;
 	box-sizing: border-box;
-	width: min(var(--container), calc(100% - var(--gap) * 2));
+	width: min(var(--container), calc(100% - 20px * 2));
 	
 	&_abs {
 		position: absolute;
-		left: max(var(--gap), calc((100% - var(--container)) / 2));
+		left: max(24px, calc((100% - var(--container)) / 2));
 	}
 	
 	&_right {
-		width: min(calc(100% - var(--gap)), calc(100% - (100% - var(--container)) / 2));
+		width: min(calc(100% - 24px), calc(100% - (100% - var(--container)) / 2));
 		margin-right: unset;
 	}
 	
 	&_left {
-		width: min(calc(100% - var(--gap)), calc(100% - (100% - var(--container)) / 2));
+		width: min(calc(100% - 24px), calc(100% - (100% - var(--container)) / 2));
 		margin-left: unset;
 	}
 	
